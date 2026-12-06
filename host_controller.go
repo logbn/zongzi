@@ -221,7 +221,7 @@ func (c *hostController) requestShardJoin(members map[uint64]string, shardID, re
 				break
 			}
 		}
-		if err == nil && res != nil && res.Value > 0 {
+		if res != nil && res.Value > 0 {
 			v = res.Value
 			break
 		}

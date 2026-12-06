@@ -171,7 +171,7 @@ func (c *shardControllerDefault) Reconcile(state *State, shard Shard, controls C
 			c.log.Errorf(`Error deleting replica: %s`, err.Error())
 			return
 		}
-		// Early exit just simplifies the logic
+		// Early exit simplifies the logic
 		return
 	}
 	// Find matching hosts for each group
